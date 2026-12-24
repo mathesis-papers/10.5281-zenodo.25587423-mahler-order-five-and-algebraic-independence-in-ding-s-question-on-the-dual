@@ -1,0 +1,339 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Mahler order five and algebraic independence in Ding's question on the dual mod-2 Stern sequence},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Mahler equations; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Mahler order five and algebraic independence in\\
+Ding's question on the dual mod-$2$ Stern sequence}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the dual mod-$2$ Stern sequence in Yubo Ding's Question~5
+(arXiv:2612.17056v2, \S13, p.~41), five coordinates give a minimal
+order-five Mahler equation and yield algebraic independence from Stern's
+series. The order stays five even with a rational linear combination of
+$1$ and Stern's series on the right. At that order the least possible
+maximum coefficient degree is $82$. Although the two sequences have the
+same average growth exponent, a positive combination of coordinates
+detects a second growth rate.
+\end{abstract}
+
+\section{The question}
+
+Among the open problems in \cite[\S13, item~5, p.~41]{ding}, Yubo Ding writes
+\begin{quote}
+``Determine the minimal $2$-Mahler functional equations satisfied by the
+generating functions of $a_m(n)$, $b_2(n)$, and $s_{\rm TM}(n)$, and
+establish their transcendence over $\mathbb Q(x)$ and algebraic
+independence relative to the Stern generating function.''
+\end{quote}
+We answer this for $b=b_2$ and its comparison with Stern's sequence $s$ \cite{stern}.
+Both sequences start with $0,1$,
+and for $u=b,s$ we have $u(2n)=u(n)$. The odd terms satisfy
+\[
+ s(2n+1)=s(n)+s(n+1),\qquad
+ b(2n+1)=
+ \begin{cases}
+ b(n)+b(n+1)& b(n)\text{ even},\\
+ 2b(n)& b(n)\text{ odd}.
+ \end{cases}
+\]
+These rules define the terms for $n\ge1$ and hold also at $n=0$
+\cite[(1.4), (11.2)]{ding}. Set
+\[
+ F(x)=\sum_{n\ge0} b(n)x^n,\qquad S(x)=\sum_{n\ge0}s(n)x^n,\qquad
+ F_i(x)=F(x^{2^i})\quad(i\ge0).
+\]
+We read equations with rational functions as identities in $\mathbb C((x))$.
+
+\begin{theorem}\label{main}
+Let $F$ and $S$ be the ordinary generating functions, starting at index zero,
+of Ding's dual mod-$2$ Stern sequence and Stern's diatomic sequence, respectively.
+Then $F$ and $S$ are algebraically independent over $\mathbb C(x)$.
+For $k\ge0$ consider
+\[
+ \sum_{i=0}^k p_i(x) F(x^{2^i})=u(x)+v(x)S(x),\qquad
+ p_i\in\mathbb C[x],\quad p_k\ne0,\quad u,v\in\mathbb C(x).
+\]
+The least possible order $k$ is five. At order five $u=v=0$ and the least
+possible $\max_i\deg p_i$ is $82$. Both minima are attained over $\mathbb Q[x]$.
+\end{theorem}
+
+Ding proves that the binary kernel of $b$ spans seven dimensions over
+$\mathbb Q$ \cite[Lemma~10, pp.~35--36]{ding}. Two identities among
+coordinate series reduce the dimension over $\mathbb C(x)$ to five.
+The resulting invertible system lets us recover a slower growing series
+from the five dilations. This step is needed for our growth comparison
+because $b$ and $s$ have the same average growth exponent.
+
+\section{Five coordinates}
+
+For each $n$ sort the pair $(u,v)=(b(n),b(n+1))$ by its parity.
+Define the column $V_n$ by the following table. Write
+$V(x)=\sum_{n\ge0}V_n x^n=(A,B,C,D,E,G,H)^t$.
+\[
+\begin{array}{c|rrrrrrr}
+ (u,v)\bmod 2&A&B&C&D&E&G&H\\\hline
+ (0,1)&u&v&0&0&0&0&0\\
+ (0,0)&0&0&u&v&0&0&0\\
+ (1,1)&0&0&0&0&u&v&0\\
+ (1,0)&0&0&0&0&0&0&u
+\end{array}
+\]
+In the last row $v=2u$, as in Ding's proof of Lemma~10.
+Indeed, if $n=2m+1$ and $b(n)$ is odd then $b(m+1)$ is odd, so
+$b(n+1)$ is odd too. Thus in the last row $n=2m$ with $b(m)$ odd,
+giving the assertion.
+
+Let $w=b(2n+1)$. Sorting the children $(u,w)$ and $(w,v)$ by the
+same table gives, with primes denoting evaluation at $x^2$,
+\begin{equation}\label{split}
+\begin{aligned}
+ A&=A'+2xE', & B&=A'+B'+xG',\\
+ C&=C'+x(C'+D'+2H'), & D&=C'+D'+x(D'+2H'),\\
+ E&=x(A'+B'), & G&=xB',\qquad H=E'+H'.
+\end{aligned}
+\end{equation}
+For example the even child of an odd $u$ is $(u,2u)$, giving the
+two summands in $H$. By substitution both
+$x(B+G)-E-H$ and $x(D+2H)-A-C$ are unchanged by replacing $x$ by
+$x^2$. Both vanish at zero since $V_0=(0,1,0,0,0,0,0)^t$.
+Any nonconstant term of least positive degree would double its degree
+under substitution, so both expressions vanish.
+
+Eliminating $C,E$ in \eqref{split} and in $F=A+C+E+H$ now gives
+\begin{equation}\label{system}
+ U(x)=N(x)U(x^2),\qquad F(x)=a(x)U(x),
+\end{equation}
+where $U=(A,B,D,G,H)^t$, $a(x)=(0,x,x,x,2x)$ and
+\[
+ N(x)=\begin{pmatrix}
+ 1&2x^3&0&2x^3&-2x\\
+ 1&1&0&x&0\\
+ -1&0&1+x+x^2&0&2x+2x^2\\
+ 0&x&0&0&0\\
+ 0&x^2&0&x^2&0
+ \end{pmatrix},\qquad
+ \det N(x)=2x^4(1+x+x^2).
+\]
+The determinant follows by expansion along the third column and then
+the row containing just $x$ as a nonzero entry.
+
+\section{Minimality and the equation}
+
+Put $T=S/x$. Splitting Stern's recurrence into even and odd terms gives
+$S(x)=(1+x+x^{-1})S(x^2)$, so $T(x)=(1+x+x^2)T(x^2)$.
+Adjoin $T$ and $1$ to the column in \eqref{system}, obtaining
+\[
+ Y=(A,B,D,G,H,T,1)^t,\qquad Y(x)=P(x)Y(x^2),\qquad
+ P=\operatorname{diag}(N,1+x+x^2,1).
+\]
+
+\begin{lemma}\label{ind}
+For each integer $m\ge1$, the seven entries of $Y(x^m)$ are linearly
+independent over $\mathbb C(x)$.
+\end{lemma}
+\begin{proof}
+We use the degree descent of Adamczewski and Faverjon
+\cite[Lemma~6.5, pp.~33--34]{af}. For the section operation see also
+Dumas \cite[\S3.2.1, p.~33]{dumas} and Chyzak et al.\
+\cite[Lemma~4.1, p.~36]{sections}. Clear denominators and write a polynomial
+row uniquely as $q(x)=\sum_{r=0}^{m-1}x^r q_r(x^m)$.
+If $q(x)Y(x^m)=0$, disjoint residue classes give $q_r(x)Y(x)=0$ for each $r$.
+
+Suppose $pY=0$ with $p\ne0$ of least maximum entry degree $d$.
+Then $pP$ annihilates $Y(x^2)$ and is nonzero since $\det P\ne0$.
+At least one of its two sections is nonzero. Both have degree at most
+$\lfloor(d+3)/2\rfloor$, so minimality forces $d\le3$.
+
+Write $Y_n=[x^n]Y$, taking $Y_n=0$ for $n<0$. The matrix $Z$ with rows
+\[
+ (Y_n^t,Y_{n-1}^t,Y_{n-2}^t,Y_{n-3}^t),\qquad 0\le n\le27,
+\]
+has determinant $2^{26}$. We use fraction-free elimination \cite{bareiss}.
+Generate $b,s$ through index $28$, use the parity table for the first
+five columns of each block, then append $s(n+1)$ and $\mathbf1_{n=0}$
+to form each $Y_n^t$ for $n\ge0$. Starting with $Z$, set $D_0=1$.
+At column $j=1,\ldots,27$ swap the first available row with nonzero
+pivot into place, put $D_j=Z_{jj}$, and replace each entry with $i,k>j$ by
+\[
+ (D_j Z_{ik}-Z_{ij}Z_{jk})/D_{j-1}.
+\]
+Indeed if the trailing matrix is $D_{j-1}$ times the ordinary elimination
+matrix, this update gives $D_j$ times the next one. Thus $D_j$ is the
+product of ordinary pivots through step $j$. The final entry is $-2^{26}$
+and the swap sign is $-1$. See also \texttt{check.py}.
+Thus the first $28$ coefficients of $pY$ force all $28$ scalar
+coefficients of $p$ to vanish.
+\end{proof}
+
+For $0\le i\le h$ let row $i$ of $R_h(x)$ be
+\[
+ a(x^{2^i})N(x^{2^i})\cdots N(x^{2^{h-1}}),
+\]
+where the matrix product is empty for $i=h$. Iterating \eqref{system}
+gives $(F_0,\ldots,F_h)^t=R_h(x)U(x^{2^h})$. At $x=1$ the rows of
+$R_4$ are $a(1)N(1)^{4-i}$, so
+\[
+ R_4(1)=\begin{pmatrix}
+ 9&98&81&73&102\\3&33&27&25&34\\1&11&9&8&12\\0&4&3&3&4\\0&1&1&1&2
+ \end{pmatrix},\qquad \det R_4(1)=6.
+\]
+Only polynomials are evaluated here. Thus $R_4$ is invertible over
+$\mathbb Q(x)$ and the first five
+dilations span exactly the entries of $U(x^{16})$. Since $T(x)$ is a
+nonzero polynomial multiple of $T(x^{16})$, Lemma~\ref{ind} with $m=16$
+shows that $F_0,\ldots,F_4,S,1$ are independent over $\mathbb C(x)$.
+This excludes every lower order even with the stated right-hand side.
+
+Delete row $i$ of $R_5$ to form $R_5^{\widehat i}$. Expansion along a
+duplicated column gives the signed-minor relation
+\begin{equation}\label{operator}
+ \sum_{i=0}^5 p_i(x)F_i(x)=0,\qquad
+ p_i(x)=(-1)^i\det R_5^{\widehat i}(x).
+\end{equation}
+Indeed the row of cofactors kills every column of $R_5$. Its first and
+last entries are $\det R_4(x^2)$ and $-\det R_4(x)\det N(x^{16})$,
+respectively, with values $6$ and $-36$ at $1$. This proves the order
+claim. Successive substitutions $x\mapsto x^2$ express each later
+dilation in the span of the first five.
+
+In particular every rational linear combination of the dilations that
+lies in the span of $1,S$ vanishes, as do its two coefficients there.
+Since $R_5$ has rank five, its left kernel is a line. Divide the six
+minors in \eqref{operator} by their polynomial gcd. The resulting row
+generates all polynomial relations of order at most five over $\mathbb C[x]$.
+Indeed a denominator in a reduced rational multiplier would divide all
+six coprime entries. A B\'ezout identity over $\mathbb Q[x]$ persists
+over $\mathbb C[x]$.
+
+For clarity, the finite degree calculation in \texttt{check.py} starts
+at $R_0=a$, stacks $R_hN(x^{2^h})$ above $a(x^{2^{h+1}})$ for
+$h=0,\ldots,4$, then deletes each row in turn and takes determinants.
+The degrees in row order are $162,162,165,167,177,177$. Successive
+polynomial gcds give a final gcd of degree $95$, leaving degrees
+$67,67,70,72,82,82$. Multiplication by a nonzero polynomial cannot
+lower their maximum. This proves the degree assertion.
+
+\section{Independence from Stern's series}
+
+Transcendence alone follows from Ding \cite[Lemma~10 and Theorem~8(1),
+pp.~35--37]{ding} and Coons \cite[Theorems~2--3, p.~3]{coons}.
+Indeed $b$ is nonnegative, integer valued and $2$-regular, and
+$\sum_{n<2^k}b(n)=\Theta(3^k)$. By monotonicity this gives growth
+$\Theta(N^{\log_2 3})$ up to $N$, so Coons's growth parameter is $3$,
+multiplicatively independent of $2$. Stern's series has the same parameter.
+To apply the growth idea to the pair we extract a different parameter.
+We give the argument directly since our weights are algebraic.
+
+Let $W=(A,B,E,G)^t$ and $W_n=[x^n]W$. Collecting the contributions
+of both children in \eqref{split} gives $W_{2n}+W_{2n+1}=MW_n$, where
+\[
+ M=\begin{pmatrix}1&0&2&0\\1&1&0&1\\1&1&0&0\\0&1&0&0\end{pmatrix}.
+\]
+Thus $\sum_{n<2^k}[x^n]W=M^k(0,1,0,0)^t$ by pairing consecutive
+coefficients. Use the cubic from
+Ding's characteristic polynomial \cite[proof of Theorem~8, p.~37]{ding}.
+Its real root $\lambda$ satisfies
+\[
+ f(z)=z^3-z^2-3z-2,\qquad f(2.511)<0<f(2.512).
+\]
+Indeed $f$ increases above $2$ and its local maximum at
+$(1-\sqrt{10})/3$ is negative. Thus $2.511<\lambda<2.512$
+(correcting the approximation $2.4675$ in that proof), and we put $d=\lambda^2-\lambda-2>0$.
+The positive row $\ell=(\lambda,d,2,d/\lambda)$ satisfies
+$\ell M=\lambda\ell$ by the cubic. Consequently $L=\ell W$ has
+nonnegative coefficients with dyadic sums $d\lambda^k$.
+
+For comparison $J(x)=(1+x^{-1})S(x)$ has coefficients $s(n)+s(n+1)$.
+The two children have sum three times the parent, so its dyadic sums
+are $3^k$.
+
+For any series $P$ with nonnegative coefficients and sums
+$c\rho^k$ up to but excluding $2^k$, where $c>0$ and $\rho>1$, set
+$r_k=\exp(-2^{-k})$. Then
+\[
+ e^{-1}c\rho^k\le P(r_k)\le c\rho^k
+ \left(1+\sum_{j\ge0}e^{-2^j}\rho^{j+1}\right).
+\]
+The lower bound uses the initial block. The upper bound adds blocks
+$[2^{k+j},2^{k+j+1})$, and the displayed sum converges.
+
+The numbers $2,3,\lambda$ are multiplicatively independent. The cubic
+has no rational root and hence is irreducible. If $\lambda^a2^b3^c=1$
+for integers $a,b,c$, taking norms to $\mathbb Q$ gives
+$2^{a+3b}3^{3c}=1$. Thus $c=0$, $a=-3b$, and $\lambda^3>2$ forces
+$b=0$. In any polynomial relation between $L$ and $J$ over $\mathbb C[x]$,
+a nonzero term $P_{ij}(x)L^iJ^j$ at $r_k$ has magnitude comparable to
+$(2^{-m}\lambda^i3^j)^k$, where $m$ is the order of vanishing of $P_{ij}$
+at $1$, since $1-r_k\sim 2^{-k}$. After collecting like terms the bases
+are distinct. The term with largest base dominates the sum of all others
+in absolute value for large $k$. Thus $L,J$ are algebraically independent
+over $\mathbb C(x)$ after clearing denominators, and so are $L,S$ since
+$J$ is a nonzero rational multiple of $S$.
+
+Finally $U(x^{16})=R_4^{-1}(F_0,\ldots,F_4)^t$, so \eqref{system}
+recovers $U(x)$, and $E=x(B+G)-H$ recovers $L$ in the same span.
+If $F,S$ were dependent, $F$ would be algebraic over $\mathbb C(x,S)$
+since $S$ is transcendental. The Stern recurrence gives
+$S(x)=(1+x+x^{-1})S(x^2)$ by splitting odd and even terms.
+Substituting $x^{2^i}$ for $x$ would therefore make every $F_i$ algebraic
+over $\mathbb C(x,S)$, and hence also $L$, a contradiction.
+This proves Theorem~\ref{main}. The other series $a_m$ and $s_{\rm TM}$
+and joint independence of the full family lie outside this argument.
+
+\newpage
+\paragraph{Formal scope.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/10faae66ff52d6bccc1261e8edfd1c0fe129fbb2/D5/S1/Recurrence/DingDualIndicator/MahlerOrder.lean}{\texttt{MahlerOrder.lean}},
+\texttt{ding\_q5\_modulus\_two} proves that five is the least homogeneous
+order over $\mathbb Q[x]$, using the signed minors, a twenty-row test for
+$U$ with determinant $-98304$, and $\det R_4(1)=6$.
+The enlarged determinant and polynomial gcd in Section~3 are exact finite
+calculations. The stronger order and degree conclusions there and the
+independence argument in Section~4 are written proofs.
+
+\begin{thebibliography}{9}
+\bibitem{af} B. Adamczewski and C. Faverjon,
+\emph{Méthode de Mahler : relations linéaires, transcendance et applications
+aux nombres automatiques} (2016).
+\href{https://arxiv.org/abs/1508.07158v2}{arXiv:1508.07158v2}.
+\bibitem{bareiss} E. H. Bareiss, \emph{Sylvester's identity and multistep
+integer-preserving Gaussian elimination}. Math. Comp. \textbf{22} (1968), 565--578.
+\href{https://doi.org/10.1090/S0025-5718-1968-0226829-0}{doi:10.1090/S0025-5718-1968-0226829-0}.
+\bibitem{sections} F. Chyzak, T. Dreyfus, P. Dumas and M. Mezzarobba,
+\emph{Computing solutions of linear Mahler equations} (2018).
+\href{https://arxiv.org/abs/1612.05518v2}{arXiv:1612.05518v2}.
+\bibitem{coons} M. Coons, \emph{An asymptotic approach in Mahler's method}
+(2017). \href{https://arxiv.org/abs/1511.07534v3}{arXiv:1511.07534v3}.
+\bibitem{ding} Y. Ding, \emph{Reduction and Complexity of Meta-Automatic
+and Meta-Regular Sequences} (2026).
+\href{https://arxiv.org/abs/2612.17056v2}{arXiv:2612.17056v2}.
+\bibitem{dumas} P. Dumas,
+\emph{Récurrences mahlériennes, suites automatiques, études asymptotiques}.
+Thèse, Université Bordeaux I, 1993, deuxième édition, 2009.
+\href{https://theses.hal.science/tel-00614660v1}{tel-00614660v1}.
+\bibitem{stern} M. A. Stern, \emph{Ueber eine zahlentheoretische Funktion.}
+J. Reine Angew. Math. \textbf{55} (1858), 193--220.
+\href{https://doi.org/10.1515/crll.1858.55.193}{doi:10.1515/crll.1858.55.193}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

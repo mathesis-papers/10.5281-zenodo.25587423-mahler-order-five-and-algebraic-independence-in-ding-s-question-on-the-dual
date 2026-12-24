@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Mahler order five and algebraic independence in Ding's question on the dual mod-2 Stern sequence"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-24"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/ding-2026-dual-indicator-mahler-order-modulus-two?version=1"
+license: "CC-BY-4.0"
