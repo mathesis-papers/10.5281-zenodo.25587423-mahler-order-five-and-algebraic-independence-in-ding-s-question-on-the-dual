@@ -5,13 +5,15 @@
 For the dual mod-2 Stern sequence in Yubo Ding's Question 5 (arXiv:2612.17056v2, §13, p. 41), five coordinates give a minimal order-five Mahler equation and yield algebraic independence from Stern's series. The order stays five even with a rational linear combination of 1 and Stern's series on the right. At that order the least possible maximum coefficient degree is 82. Although the two sequences have the same average growth exponent, a positive combination of coordinates detects a second growth rate.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25587424](https://doi.org/10.5281/zenodo.25587424)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25587423](https://doi.org/10.5281/zenodo.25587423)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [ding-2026-dual-indicator-mahler-order-modulus-two](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ding-2026-dual-indicator-mahler-order-modulus-two?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Mahler order five and algebraic independence in Ding's question on the dual mod-2 Stern sequence. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/ding-2026-dual-indicator-mahler-order-modulus-two?version=1
+Haobo Ma, Wenlin Zhang (2026). Mahler order five and algebraic independence in Ding's question on the dual mod-2 Stern sequence. Mathesis, version 1. https://doi.org/10.5281/zenodo.25587424
 
 ## Statement progress
 
